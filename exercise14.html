@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <h1>Afficher et compter les nombres inferieurs à 20</h1>
+    <p id="result"></p>
+    <script>
+      let i = 1;
+      let count = 0;
+      while (i <= 10) {
+        let number = parseInt(prompt("Entre un nombre"));
+        if (number < 20) {
+          count += 1;
+        }
+        i++;
+      }
+      console.log(count);
+    </script>
+  </body>
+</html>

@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+ <p id="result"></p>  
+  <h1> Somme des nombres pairs compris entre 10 et 30</h1>
+  <script>
+    let i = 1;
+    let sum = 0;
+ 
+    while (i <=10 ) 
+    {  
+      let number = parseInt(prompt("Entre un nombre"));
+      if (number > 10 && number < 30 && number % 2 == 0) {
+        sum += number;
+      }
+      
+      i ++;
+
+    }
+  console.log(sum);
+    document.getElementById("result").innerHTML = sum;
+  </script>
+</body>
+</html>

@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <p id="result"></p>
+    <h1>Trouver le - plus petit des 10 nombres -minimum de 10 nombres</h1>
+    <script>
+      let min = Infinity;
+      let i = 1;
+      while (i <= 10) {
+        let number = parseInt(prompt("Entre un nombre"));
+        if (number < min) {
+          min = number;
+        }
+        i++;
+      }
+      console.log(min);
+      document.getElementById("result").innerHTML = min;
+    </script>
+  </body>
+</html>

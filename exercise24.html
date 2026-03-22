@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <p id="result"></p>
+    <h1>Le poids de 40 eleves le plus élevé sous 50 kg</h1>
+    <script>
+      let max = 0;
+      let i = 1;
+      while (i <= 40) {
+        let number = parseInt(prompt("Entre un nombre"));
+        if (number < 50 && number > max) {
+          max = number;
+        }
+        i++;
+      }
+      console.log(max);
+      document.getElementById("result").innerHTML = max;
+    </script>
+  </body>
+</html>
